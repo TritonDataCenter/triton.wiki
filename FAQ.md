@@ -20,6 +20,6 @@ You can sacrifice an "OS disk" for that. Assuming you have KVM over IP access on
 - reboot the server using the "OS disk" you just created
 
 ### Other questions
-- What are the networking requirements for successful communication between SDC and CN? Between SDC datacenters? 
+- What are the networking requirements for successful communication between SDC and CN? Between SDC datacenters? https://docs.joyent.com/sdc7/sdc7-installation-prerequisites#firewallrules
 - How do I set up communication between datacenters? See doc https://docs.joyent.com/sdc6/smartdatacenter-6-knowledge-base/setting-up-multiple-datacenters
 - Provisioning new virtual machines with SSH PKI access. See doc https://docs.joyent.com/jpc/securing-your-infrastructure/managing-authentication/managing-ssh-keys#ManagingSSHKeys-AddinganSSHKey
