@@ -19,3 +19,5 @@ You can sacrifice an "OS disk" for that. Assuming you have KVM over IP access on
 - ```dd``` the ```.img``` file into your "OS disk". You can display the disks using ```format </dev/null```. For example, using ```c0t0d0``` as the OS disk, the command would be ```dd if=name_of_img_file.img of=/dev/rdsk/c0t0d0p0 bs=1024k```
 - reboot the server using the "OS disk" you just created
 
+### Other questions
+- What are the networking requirements for successful communication between SDC and CN? Between SDC datacenters? 
