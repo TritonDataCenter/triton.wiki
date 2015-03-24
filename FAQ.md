@@ -28,7 +28,7 @@ The following ports will need to be directly (unproxied) reachable from the new 
     NTP (Port 123)
     DNS (Port 53)
     HTTP (Port 80)
-    HTTPS (Port 413)
+    HTTPS (Port 443)
     HTTP Alternate (Port 8080)
 
 
